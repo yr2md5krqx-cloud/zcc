@@ -10,6 +10,12 @@
 4. 通过 Pull Request 汇总改动
 5. 合并或部署前先完成测试和验证
 
+## 部署
+
+项目使用 GitHub Pages 做最小部署入口。
+
+main 分支更新后，GitHub Actions 会运行 `Deploy Pages` 工作流并发布 `index.html`。
+
 ## 常用命令
 
 项目尚未选择技术栈。后续添加前端、后端或脚本工程后，在这里补充安装、开发、测试和构建命令。
